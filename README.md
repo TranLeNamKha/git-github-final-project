@@ -4,5 +4,7 @@ It demonstrates key Git and GitHub skills, including forking, cloning, branching
 and creating pull requests, along with standard open-source project files such as a license,
 code of conduct, and contributing guidelines.
 
+Simple Interest = (Principal × Rate × Time) / 100
+
 ## Project Name
 Git and GitHub Final Project
